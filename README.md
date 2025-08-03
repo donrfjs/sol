@@ -8,3 +8,4 @@
 # newwithlegend
 # fixresultationsol
 # fixresultationsol
+# sol
